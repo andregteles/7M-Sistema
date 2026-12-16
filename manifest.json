@@ -1,0 +1,17 @@
+{
+  "name": "7M SCOUT – Inteligência de Goleiro",
+  "short_name": "7M SCOUT",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#171717",
+  "theme_color": "#171717",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
